@@ -23,6 +23,7 @@
 
 ## 目录与阅读入口
 
+- **飞书在线阅读版（手机/电脑排版更友好）**：[《AI 认知地图》v0.3](https://my.feishu.cn/docx/SEvjdw81Dos6ztxHaQ3c0JF5n4f)
 - 全书实时目录与点亮进度：[TOC.md](TOC.md)
 - 全书合集版阅读：[AI_认知地图_合集.md](AI_认知地图_合集.md)
 - 修订演化日志：[CHANGELOG.md](CHANGELOG.md)
